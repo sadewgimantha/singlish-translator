@@ -1,0 +1,15 @@
+Singlish Translator – Freeware License
+Copyright (c) 2026 YOUR NAME. All rights reserved.
+
+Permission is granted to use this software free of charge for personal and
+commercial purposes, and to share the unmodified installer free of charge.
+
+You may NOT: sell or charge for this software, modify or reverse engineer it,
+remove this notice, or present it as your own work.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS
+NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.
+
+This software uses the Google Gemini API, which is subject to Google's own
+terms. Google and Gemini are trademarks of Google LLC. This software is not
+affiliated with or endorsed by Google.

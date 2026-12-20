@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Singlish Translator – type Singlish, get English</title>
+<meta name="description" content="Free Windows app: type Singlish anywhere, press Enter, and it becomes natural English.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#161a2b;--muted:#5b6177;--accent:#6a4cf5;--accent2:#1877f2;--line:#e3e6f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1220;--card:#181c30;--text:#eef0fa;--muted:#9aa1bd;--line:#2a3050}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hero{text-align:center;padding:56px 0 32px}
+.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(106,76,245,.35)}
+h1{font-size:clamp(2rem,6vw,3rem);margin:20px 0 8px;line-height:1.15}
+.tag{color:var(--muted);font-size:1.15rem;margin:0 auto 28px;max-width:560px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:12px;font-size:1.05rem}
+.btn:hover{filter:brightness(1.08)}
+.sub{color:var(--muted);font-size:.9rem;margin-top:12px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:32px 0;font-size:1.1rem;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
+.demo code{background:var(--bg);padding:6px 12px;border-radius:8px;border:1px solid var(--line)}
+.arrow{color:var(--accent);font-weight:700;font-size:1.4rem}
+h2{margin:44px 0 14px;font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card b{display:block;margin-bottom:4px}
+.num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;margin-right:8px}
+ol{padding-left:0;list-style:none}
+ol li{margin:12px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+footer{text-align:center;color:var(--muted);font-size:.88rem;padding:48px 0 40px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <img src="icon.png" alt="Singlish Translator icon">
+    <h1>Singlish Translator</h1>
+    <p class="tag">Type Singlish anywhere on your PC, press Enter, and it turns into natural English. Free.</p>
+    <a class="btn" href="https://github.com/YOUR-GITHUB-USERNAME/singlish-translator/releases/latest">Download for Windows</a>
+    <div class="sub">Free · Windows 10/11 · v1.0.0</div>
+  </header>
+
+  <div class="demo">
+    <code>mata gedara yanna one</code><span class="arrow">→ Enter →</span><code>I want to go home</code>
+  </div>
+
+  <section>
+    <h2>Why you'll like it</h2>
+    <div class="grid">
+      <div class="card"><b>Works everywhere</b>WhatsApp Web, Word, Notepad, email, browsers: any app where you type.</div>
+      <div class="card"><b>Understands real Singlish</b>Casual spelling and mixed English words are handled by AI, not strict rules.</div>
+      <div class="card"><b>Stays out of the way</b>Lives in the system tray. Turn it on or off with Ctrl+Alt+T.</div>
+      <div class="card"><b>Free forever</b>You use your own free Google Gemini key, so there is nothing to pay.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Get started in 3 steps</h2>
+    <ol>
+      <li><span class="num">1</span>Download and run <b>SinglishTranslator_Setup.exe</b>.</li>
+      <li><span class="num">2</span>Get a free key at <a href="https://aistudio.google.com">aistudio.google.com</a> (Get API key) and paste it when the app asks.</li>
+      <li><span class="num">3</span>Type Singlish in any app and press <b>Enter</b>. Press Enter again to send.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Good to know</h2>
+    <details><summary>My antivirus or Windows shows a warning</summary>
+      The app watches your keystrokes to know which sentence to translate, and unsigned apps that do this often trigger a "unknown publisher" warning. It only keeps the sentence you are typing in memory, and sends it out only when you press Enter. Choose "More info → Run anyway" if you trust it.</details>
+    <details><summary>What happens to my text?</summary>
+      When you press Enter, that one sentence is sent to Google's Gemini service for translation. Nothing is sent to the developer. Don't translate passwords, banking details or other sensitive info. See the <a href="PRIVACY.md">privacy notice</a>.</details>
+    <details><summary>The Gemini free key doesn't work in my country</summary>
+      Google's free tier isn't available in every region. Check the terms on aistudio.google.com for your country.</details>
+    <details><summary>How do I turn it off or quit?</summary>
+      Press Ctrl+Alt+T, or right-click the tray icon (near the clock) and choose Enabled or Quit.</details>
+  </section>
+
+  <footer>
+    Copyright &copy; 2026 YOUR NAME. All rights reserved.<br>
+    Not affiliated with Google. Gemini is a trademark of Google LLC.
+  </footer>
+</div>
+</body>
+</html>
